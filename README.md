@@ -31,6 +31,7 @@ Allow the student to view or print the confirmation for future reference.
 
 ## Sequence diagram:
 
+<img width="986" height="714" alt="image" src="https://github.com/user-attachments/assets/6a893018-e4b7-4381-9e24-08cf3f324d3a" />
 
 ## Package diagram:
 
