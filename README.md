@@ -19,22 +19,26 @@ Allow the student to view or print the confirmation for future reference.
 # DIAGRAMS:
 ## Usecase diagram:
 
+<img width="1027" height="776" alt="image" src="https://github.com/user-attachments/assets/48e49ddc-76c5-461e-8aa2-df6220d05be4" />
 
 ## Class diagram:
 
+<img width="1037" height="771" alt="image" src="https://github.com/user-attachments/assets/579d0b55-2f08-4ae8-a098-15ccaf946ddc" />
 
 ## Activity diagram:
 
+<img width="1045" height="785" alt="image" src="https://github.com/user-attachments/assets/50dba4d0-2b54-4023-89a7-8ae0f7ed5b00" />
 
 ## Sequence diagram:
 
 
 ## Package diagram:
 
+<img width="1030" height="780" alt="image" src="https://github.com/user-attachments/assets/1519f22f-bb6e-4c9b-9745-df2737d6057f" />
 
 ## Communication diagram:
 
-
+<img width="1005" height="776" alt="image" src="https://github.com/user-attachments/assets/335ba5ca-63e5-4d64-b2b9-a4a3cff4e847" />
 
 # RESULT:
 The Online Examination Registration System successfully streamlines and automates the exam registration process for students and administrators.
